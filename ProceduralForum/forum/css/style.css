@@ -1,0 +1,99 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.connected-user {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+main {
+    padding: 20px;
+}
+
+
+
+.article {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+.article h3 {
+    margin-top: 0;
+}
+
+.auteur {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}
+
+
+
+.btn {
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Bouton vert (Créer, Connexion) */
+.btn-green {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Bouton jaune (Modifier un article) */
+.btn-yellow {
+    background-color: #f1c40f;
+    color: black;
+}
+
+/* Bouton rouge (Supprimer) */
+.btn-red {
+    background-color: #e74c3c;
+    color: white;
+}
+
+
+
+.btn-blue {
+    background-color: #4da3ff; /* bleu clair */
+    color: white;
+}
+
+
+
+.error {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 10px;
+}

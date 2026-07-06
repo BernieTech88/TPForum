@@ -1,0 +1,12 @@
+
+
+
+Lien github:
+https://github.com/BernieTech88/TPForum
+
+
+Pour executer en local :
+https://localhost:8080index.php
+
+le fichier db/connex.php 
+ contiendra votre mot de passe de votre machine local pour se connecter la base de donnée
